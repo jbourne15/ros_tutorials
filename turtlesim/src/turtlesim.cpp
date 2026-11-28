@@ -42,6 +42,7 @@ public:
   {
     rclcpp::init(argc, argv);
     nh_ = rclcpp::Node::make_shared("turtlesim");
+    RCLCPP_INFO(nh_->get_logger(), "Startup marker: reed7k2");
   }
 
   ~TurtleApp()
