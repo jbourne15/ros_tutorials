@@ -208,6 +208,8 @@ public:
     puts("Use g|b|v|c|d|e|r|t keys to rotate to absolute orientations. 'f' to cancel a rotation.");
     puts("'q' to quit.");
 
+    RCLCPP_INFO(nh_->get_logger(), "Keyboard teleoperation is ready.");
+
     while (running) {
       // get the next event from the keyboard
       try {
